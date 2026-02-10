@@ -13,7 +13,7 @@
   "dependencies": {
     "@chatscope/chat-ui-kit-react": "^1.10.1",
     "aos": "^3.0.0-beta.6",
-    "axios": "^1.5.0",
+    "axios": "^1.13.5",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
     "react": "^18.2.0",
